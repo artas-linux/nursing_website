@@ -74,6 +74,12 @@ When creating this spec from a user prompt:
 - **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
 - **FR-005**: System MUST [behavior, e.g., "log all security events"]
 
+### Non-Functional Requirements
+- **NFR-001**: The system MUST adhere to WCAG 2.1 AA accessibility standards.
+- **NFR-002**: The system MUST be fully responsive and functional on major desktop and mobile browsers.
+- **NFR-003**: All user data MUST be handled in accordance with strict privacy and security protocols.
+- **NFR-004**: The website's content and tone MUST be professional, compassionate, and clear.
+
 *Example of marking unclear requirements:*
 - **FR-006**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]
 - **FR-007**: System MUST retain user data for [NEEDS CLARIFICATION: retention period not specified]

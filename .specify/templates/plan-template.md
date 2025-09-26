@@ -47,7 +47,12 @@
 ## Constitution Check
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- **User Trust & Privacy**: Does the design prioritize user data security and consent?
+- **Professionalism**: Does the proposed solution align with the professional and compassionate tone of the service?
+- **Accessibility**: Are WCAG guidelines considered in the design and technology choices?
+- **Responsiveness**: Is the architecture designed for reliable performance across all devices?
+- **Visual Design**: Does the plan adhere to the calming color palette and clean, modern aesthetic?
+- **Maintainability**: Does the technical approach favor modular, reusable components and web best practices?
 
 ## Project Structure
 

@@ -92,6 +92,7 @@ Task: "Integration test auth in tests/integration/test_auth.py"
 ```
 
 ## Notes
+- All tasks MUST be executed in alignment with the project constitution.
 - [P] tasks = different files, no dependencies
 - Verify tests fail before implementing
 - Commit after each task
